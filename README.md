@@ -217,3 +217,7 @@ For DMCA / legal information and takedown instructions, see the in-app DMCA page
 <p align="center">
   Made with 💙 for the Dantotsu community.
 </p>
+
+---
+
+*This project is developed and maintained by [Nekosphere](https://github.com/Nekomo-App) — founded, developed, and led by [N3K0](https://github.com/MarshMeadow).*
