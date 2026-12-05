@@ -1,3 +1,7 @@
+> **Mirror backup of [Nekomo-App/dantotsu-updater-web](https://github.com/Nekomo-App/dantotsu-updater-web)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # 🌟 Dantotsu App Updater Website
 
 <p align="center">
